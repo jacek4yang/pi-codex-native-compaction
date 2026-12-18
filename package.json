@@ -49,14 +49,14 @@
     "@earendil-works/pi-coding-agent": "*"
   },
   "devDependencies": {
-    "@earendil-works/pi-ai": "1.0.2",
-    "@earendil-works/pi-coding-agent": "1.0.2",
-    "@types/node": "^24.0.0",
-    "eslint": "^9.0.0",
-    "prettier": "^3.9.9",
-    "tsx": "^4.20.0",
-    "typescript": "^5.9.0",
-    "typescript-eslint": "^8.0.0"
+    "@earendil-works/pi-ai": "1.10.0",
+    "@earendil-works/pi-coding-agent": "1.10.0",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "typescript-eslint": "^8.76.0"
   },
   "author": {
     "name": "Jacek Yang",
